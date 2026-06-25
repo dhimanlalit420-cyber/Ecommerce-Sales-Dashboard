@@ -1,0 +1,6 @@
+E-Commerce Sales Dashboard
+
+Total Sales: 206500
+Total Profit: 35100
+Top City: Mumbai
+Top Category: Electronics

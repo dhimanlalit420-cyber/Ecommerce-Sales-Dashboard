@@ -1,0 +1,11 @@
+OrderID,Product,Category,City,Sales,Profit
+1001,Laptop,Electronics,Delhi,50000,8000
+1002,Mouse,Electronics,Mumbai,1500,300
+1003,Keyboard,Electronics,Delhi,2500,500
+1004,Chair,Furniture,Chandigarh,7000,1200
+1005,Table,Furniture,Delhi,12000,2500
+1006,Laptop,Electronics,Mumbai,55000,9000
+1007,Phone,Electronics,Chandigarh,30000,5000
+1008,Chair,Furniture,Delhi,6500,1100
+1009,Phone,Electronics,Mumbai,28000,4500
+1010,Table,Furniture,Chandigarh,14000,3000
